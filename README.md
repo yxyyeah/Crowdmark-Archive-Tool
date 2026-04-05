@@ -14,7 +14,7 @@ Rather than saving raw PDFs or static screenshots, this tool actively traverses 
 
 ### Installation
 
-1. **Clone or download** this repository to your local machine.
+1. **Clone this repository** or **download `crowdmark_scraper.py`** to your local machine.
 2. **Install the required Python packages**:
    ```bash
    pip install playwright beautifulsoup4
